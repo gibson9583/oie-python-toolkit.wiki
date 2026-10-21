@@ -10,6 +10,8 @@ New Python rules, steps, Readers, and Writers select that environment. For third
 
 The examples below use JSON object messages and no outbound template. Configure the channel's data types accordingly. Do not paste JSON dictionary operations into a RAW or XML context without the conversion described in [Filters and transformers](https://github.com/gibson9583/oie-python-toolkit/wiki/Filters-and-transformers).
 
+For a visual orientation, see the [Script Environments screen](https://github.com/gibson9583/oie-python-toolkit/wiki/Environments-and-deployment#script-environments-screen), [filter editor](https://github.com/gibson9583/oie-python-toolkit/wiki/Filters-and-transformers#filter-editor), and [transformer editor](https://github.com/gibson9583/oie-python-toolkit/wiki/Editor-testing-and-troubleshooting#transformer-editor).
+
 ## 1. Produce one JSON message
 
 Select **Python Reader** as the source connector. This fixture emits one message **on every poll**, so use a controlled test channel and stop it when finished.
